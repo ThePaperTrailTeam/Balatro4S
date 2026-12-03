@@ -11,7 +11,7 @@ _Native C and OpenGL ES 2.0, the rules of Balatro, your own copy of the game_
 ![C](https://img.shields.io/badge/c-1a1a2e?style=for-the-badge&logo=c&logoColor=ffffff)
 ![OpenGL ES 2.0](https://img.shields.io/badge/opengl_es-2.0-5586a4?style=for-the-badge&logo=opengl&logoColor=ffffff)
 ![Cydia](https://img.shields.io/badge/cydia-6d83a2?style=for-the-badge)
-[![MIT licence](https://img.shields.io/badge/mit_licence-3a3f47?style=for-the-badge)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-3a3f47?style=for-the-badge)](LICENSE)
 [![Release](https://img.shields.io/github/v/release/Stiven-Gjekaj/Balatro4S?style=for-the-badge&label=release&color=16181c)](https://github.com/Stiven-Gjekaj/Balatro4S/releases/latest)
 [![Ko-fi](https://img.shields.io/badge/ko--fi-support_this_project-f26a1b?style=for-the-badge&logo=ko-fi&logoColor=ffffff)](https://ko-fi.com/stivengjekaj)
 
@@ -196,7 +196,7 @@ If you find Balatro4S useful, you can support its development here.
 
 ## Licence
 
-The code is under the MIT licence. See [LICENSE](LICENSE). Balatro4S uses
+The code is under the CC BY-NC 4.0 licence. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). Balatro4S uses
 stb_vorbis by Sean Barrett under the MIT licence or the public domain, as
 [src/third_party/README.md](src/third_party/README.md) tells. Balatro and
 its art, sounds, font, and text belong to LocalThunk and Playstack.
