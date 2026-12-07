@@ -21,7 +21,7 @@ Each entry gives the reason. The owner made these choices on 2026-10-18.
 ## The assets of Balatro
 
 - **The repository is public and holds no file of Balatro.** The licence of
-  the new code is CC BY-NC 4.0. The art, the sounds, the font, and the text of
+  the new code is GPL-3.0-or-later. The art, the sounds, the font, and the text of
   Balatro belong to their owners.
 - **The app reads the assets from the Balatro.love of the owner of the
   phone.** The owner copies `Balatro.love` from a bought copy of Balatro to
